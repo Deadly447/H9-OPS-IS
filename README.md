@@ -170,7 +170,7 @@ install [H9 OPS](https://github.com/Deadly447/H9-OPS) instead.
 
 H9 OPS IS is built from the same source as H9 OPS, as a build flavor, in the main repo:
 **https://github.com/Deadly447/H9-OPS**. File issues and follow development there. This repo
-carries the H9 OPS IS releases only.
+carries the H9 OPS IS releases and its [roadmap](ROADMAP.md).
 
 ## License
 
