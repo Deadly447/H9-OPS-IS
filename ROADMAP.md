@@ -65,6 +65,13 @@ developed.
       own numbers; a notification after each automatic beacon saying where it
       went or why not.
 
+### Radio setup
+
+- [x] **Program the radio from the app** (1.4.0): channels and settings over Bluetooth
+      or USB-C, shared with H9 OPS.
+- [x] **Program the radio from a computer:** H9 OPS Desktop 0.7.0 (Linux for now) reads
+      and writes channels and every setting. Windows is on the H9 OPS roadmap.
+
 ### Getting the app
 
 - [x] **Its own repo:** H9 OPS IS releases live here, H9 OPS releases in
