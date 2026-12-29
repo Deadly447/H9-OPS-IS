@@ -18,11 +18,13 @@ developed.
       your transmitter by messaging you. Messages an iGate put on the air will
       still be acked on the air. Until then, turning on "Keep my messages off
       the internet" stops these acks, and everything else you send to APRS-IS.
-- [ ] **Line-length cap on APRS-IS.** Stop reading a server line at about 1 KB,
-      so a bad server can't run the app out of memory.
 
 ### Features
 
+- [ ] **iGate: messages back to the radio.** Optional and off by default: carry
+      internet messages to stations your radio heard directly in the last 30
+      minutes, with a limit on how often it transmits. It makes the radio
+      transmit by itself, so the receive-only iGate gets proven first.
 - [ ] **Callsign lookup.** A station's licence details (name, class, grid,
       dates) from public databases, with what the app has heard of it.
 
@@ -44,6 +46,13 @@ developed.
 - [x] **Acks for APRS-IS messages** (1.3.1, 1.3.4): when logged in with a
       passcode and "Keep my messages off the internet" is off. H9 OPS never acks
       internet messages.
+- [x] **iGate, receive-only** (1.5.0): passes on what your radio hears to APRS-IS.
+      NOGATE packets are held back, nothing is sent late, and the Log says what
+      happened to each packet.
+- [x] **Server by region** (1.5.0), or your own.
+- [x] **Line-length cap** (1.5.0): a bad server can't run the app out of memory.
+- [x] **Internet packets stay marked** (1.5.0) as APRS-IS after a restart and in
+      exported logs.
 - [x] **Keeps running with the app closed** (1.3.5): APRS-IS and the automatic
       beacon in a background service, back after a restart.
 - [x] **Stations: All · RF · Via** (1.4.3): RF is everything your own radio

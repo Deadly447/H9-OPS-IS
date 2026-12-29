@@ -155,11 +155,15 @@ Then:
 Everything APRS-IS is **off until you turn it on** under **Settings → APRS-IS**:
 
 - **Receiving:** stations, weather, objects and messages from APRS-IS, on the same lists and map
-  as the radio's, each marked APRS-IS or RF. Default server `rotate.aprs2.net`, or your own. A
+  as the radio's, each marked APRS-IS or RF. Pick your region's servers, or your own. A
   range of 1–500 km around your position, up to 2000 stations, plus your own filter.
 - **Sending:** beacon your position over the radio, to APRS-IS, or both — by hand or
   automatically (fixed interval or SmartBeaconing). With a passcode and "Keep my messages off the
   internet" off, it also acks messages from APRS-IS.
+- **iGate:** pass on what your radio hears to APRS-IS, with your callsign as the iGate. Receive-only, so
+  it's most useful where no other iGate hears your area; where others do, leave it off. It publishes
+  other people's packets (NOGATE ones are held back). The Log marks each packet IGATED, HELD or MISSED.
+  Your callsign shows on sites like aprs.fi only when your copy arrives first.
 - An **online map** (OpenStreetMap and others) as the main map, with offline maps underneath.
 
 ## Privacy note
