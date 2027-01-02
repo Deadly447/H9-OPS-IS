@@ -150,6 +150,29 @@ Then:
    [MAPS.md](https://github.com/Deadly447/H9-OPS/blob/main/MAPS.md). (H9 OPS IS also has an online
    map, so an offline map is optional here.)
 
+## Missing packets while charging
+
+Charging the radio while it listens can make it miss packets, sometimes all of them. The app stays
+connected and everything looks normal; the list just stops growing.
+
+**Why:** chargers, cables and the battery's own charging circuit switch power on and off very fast, and
+that can give off radio noise on the same frequencies the radio listens to. APRS signals are often weak, so
+the noise buries them before they can be decoded. On one TD-H9 we measured, the background noise on the APRS
+channel rose by about 20 dB (100 times the power) while charging, and no packets got through until it
+was off the charger. Not every charger does this: some setups work fine.
+
+This only affects what the radio hears. Stations from APRS-IS still arrive, so the list can look busy while the
+radio hears nothing: check the ones marked RF. With the iGate on, packets the radio misses aren't passed on either.
+
+**What to do:**
+
+- Unplug the radio when you need APRS. There's no need to restart it.
+- Try another charger and cable, or a power bank.
+- Keep the charger and cable away from the radio and its antenna. A clip-on ferrite on the cable may help.
+- Or charge a spare battery away from the radio.
+
+A few quiet minutes are normal where there isn't much traffic. If it stays quiet, unplug the charger first.
+
 ## Using APRS-IS
 
 Everything APRS-IS is **off until you turn it on** under **Settings → APRS-IS**:
